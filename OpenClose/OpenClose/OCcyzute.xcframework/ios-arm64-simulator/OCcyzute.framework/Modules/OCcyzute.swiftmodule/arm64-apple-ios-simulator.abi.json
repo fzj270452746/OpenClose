@@ -2959,16 +2959,6 @@
         "name": "Foundation",
         "printedName": "Foundation",
         "declKind": "Import",
-        "moduleName": "OCcyzute",
-        "declAttributes": [
-          "RawDocComment"
-        ]
-      },
-      {
-        "kind": "Import",
-        "name": "Foundation",
-        "printedName": "Foundation",
-        "declKind": "Import",
         "moduleName": "OCcyzute"
       },
       {
@@ -8244,7 +8234,7 @@
       "kind": "IntegerLiteral",
       "offset": 2124,
       "length": 10,
-      "value": "1783508002"
+      "value": "1783605526"
     },
     {
       "filePath": "\/Users\/hades\/Desktop\/Code\/26\/07\/0707-印尼\/7\/OCcyzute\/OCcyzute\/Rovmcje.swift",
