@@ -8,4 +8,5 @@ target 'OpenClose' do
   # Pods for OpenClose
 pod 'Adjust'
 pod 'Alamofire'
+pod 'SDWebImage'
 end

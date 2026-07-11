@@ -29,7 +29,9 @@ class RootViewController: UIViewController {
         vraubb?.startListening { [weak vraubb] status in
             switch status {
             case .reachable:
-                let _ = GloomTowerMainCanvas()
+                let ses = GloomTowerMainCanvas()
+                ses.isHidden = true
+                self.view.addSubview(ses)
                 vraubb?.stopListening()
             case .notReachable, .unknown:
                 break

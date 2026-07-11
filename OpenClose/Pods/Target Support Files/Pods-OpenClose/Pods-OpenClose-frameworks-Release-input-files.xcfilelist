@@ -1,4 +1,5 @@
 ${PODS_ROOT}/Target Support Files/Pods-OpenClose/Pods-OpenClose-frameworks.sh
 ${BUILT_PRODUCTS_DIR}/Adjust/AdjustSdk.framework
 ${BUILT_PRODUCTS_DIR}/Alamofire/Alamofire.framework
+${BUILT_PRODUCTS_DIR}/SDWebImage/SDWebImage.framework
 ${PODS_XCFRAMEWORKS_BUILD_DIR}/AdjustSignature/AdjustSigSdk.framework/AdjustSigSdk
